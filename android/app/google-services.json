@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346808383932",
+    "project_id": "dialiease-a6300",
+    "storage_bucket": "dialiease-a6300.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346808383932:android:f678ed8b10b96b6da853b9",
+        "android_client_info": {
+          "package_name": "com.rhizza.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE67B19HoKsmCTTiGY2x-tJa7Lz6ILCPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,14 @@
+export default{
+  PRIMARY:'#395886',
+  GREEN:'#477077',
+  WHITE:'#FFFFFF',
+  BGWHITE:'#rEEF0F5',
+  LBLUE:'#8AAEE0',
+  GRAY:'#D9D9D9',
+  DGRAY:'#666666',
+  YELLOW:"#E5A939",
+  ORANGE : '#FF9800',
+  RED : '#7e1c15ff',
+  BLUE : '#2196F3',
+  LIGHT_GRAY :'#E0E0E0',
+}
